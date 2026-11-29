@@ -2,8 +2,8 @@
   "matches": 47,
   "correct": 34,
   "accuracy_pct": 72,
-  "brier": 0.4454,
-  "log_loss": 0.7619,
+  "brier": 0.4448,
+  "log_loss": 0.7609,
   "method": "as-of-then replay: every completed match re-scored with only the form and rankings available before its own push-back",
   "replay": [
     {
@@ -57,7 +57,7 @@
     {
       "id": "D4",
       "pick": "HOME",
-      "conf_pct": 60,
+      "conf_pct": 57,
       "correct": false
     },
     {
@@ -183,7 +183,7 @@
     {
       "id": "S2G2",
       "pick": "HOME",
-      "conf_pct": 60,
+      "conf_pct": 57,
       "correct": true
     },
     {
@@ -231,7 +231,7 @@
     {
       "id": "S2G4",
       "pick": "HOME",
-      "conf_pct": 88,
+      "conf_pct": 89,
       "correct": true
     },
     {
@@ -289,5 +289,5 @@
       "correct": false
     }
   ],
-  "updated_at": "2026-11-27T04:38:46.397370+00:00"
+  "updated_at": "2026-11-29T02:45:16.189639+00:00"
 }
