@@ -4,7 +4,7 @@
   "location": "Belgium & Netherlands",
   "start": "2026-08-15",
   "end": "2026-08-30",
-  "last_updated": "2026-12-09T01:11:29.948156+00:00",
+  "last_updated": "2026-12-09T13:52:19.478161+00:00",
   "source": "FIH TMS",
   "phases": [
     "Pool A",
@@ -149,7 +149,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-24T14:30:44.625947+00:00",
+        "generated_at": "2026-12-09T13:52:19.460291+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -456,16 +456,16 @@
               "onAt": "48:17"
             },
             {
-              "playerId": "WAL_09",
-              "name": "Jack Pritchard",
-              "number": 23,
+              "playerId": "WAL_07",
+              "name": "Fred Newbold",
+              "number": 17,
               "position": null,
               "onAt": "26:07"
             },
             {
-              "playerId": "WAL_07",
-              "name": "Fred Newbold",
-              "number": 17,
+              "playerId": "WAL_09",
+              "name": "Jack Pritchard",
+              "number": 23,
               "position": null,
               "onAt": "48:33"
             },
@@ -4596,7 +4596,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-11-23T21:51:01.526254+00:00",
+        "generated_at": "2026-12-09T13:52:19.463661+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -4896,16 +4896,16 @@
               "onAt": "08:11"
             },
             {
-              "playerId": "WAL_09",
-              "name": "Jack Pritchard",
-              "number": 23,
+              "playerId": "WAL_07",
+              "name": "Fred Newbold",
+              "number": 17,
               "position": null,
               "onAt": "23:09"
             },
             {
-              "playerId": "WAL_07",
-              "name": "Fred Newbold",
-              "number": 17,
+              "playerId": "WAL_09",
+              "name": "Jack Pritchard",
+              "number": 23,
               "position": null,
               "onAt": "35:59"
             },
@@ -8139,7 +8139,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-28T17:54:04.946182+00:00",
+        "generated_at": "2026-12-09T13:52:19.466083+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -8446,16 +8446,16 @@
               "onAt": "14:51"
             },
             {
-              "playerId": "WAL_09",
-              "name": "Jack Pritchard",
-              "number": 23,
+              "playerId": "WAL_07",
+              "name": "Fred Newbold",
+              "number": 17,
               "position": null,
               "onAt": "40:37"
             },
             {
-              "playerId": "WAL_07",
-              "name": "Fred Newbold",
-              "number": 17,
+              "playerId": "WAL_09",
+              "name": "Jack Pritchard",
+              "number": 23,
               "position": null,
               "onAt": "28:44"
             },
@@ -14352,7 +14352,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-28T17:54:04.951591+00:00",
+        "generated_at": "2026-12-09T13:52:19.470215+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -14659,16 +14659,16 @@
               "onAt": "22:18"
             },
             {
-              "playerId": "WAL_09",
-              "name": "Jack Pritchard",
-              "number": 23,
+              "playerId": "WAL_07",
+              "name": "Fred Newbold",
+              "number": 17,
               "position": null,
               "onAt": "50:24"
             },
             {
-              "playerId": "WAL_07",
-              "name": "Fred Newbold",
-              "number": 17,
+              "playerId": "WAL_09",
+              "name": "Jack Pritchard",
+              "number": 23,
               "position": null,
               "onAt": "10:40"
             },
@@ -18456,7 +18456,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-10-27T12:54:41.497534+00:00",
+        "generated_at": "2026-12-09T13:52:19.472957+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -18763,16 +18763,16 @@
               "onAt": "17:45"
             },
             {
-              "playerId": "WAL_09",
-              "name": "Jack Pritchard",
-              "number": 23,
+              "playerId": "WAL_07",
+              "name": "Fred Newbold",
+              "number": 17,
               "position": null,
               "onAt": "21:22"
             },
             {
-              "playerId": "WAL_07",
-              "name": "Fred Newbold",
-              "number": 17,
+              "playerId": "WAL_09",
+              "name": "Jack Pritchard",
+              "number": 23,
               "position": null,
               "onAt": "39:57"
             },
@@ -21003,7 +21003,7 @@
       "events": [],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-24T12:23:07.506277+00:00",
+        "generated_at": "2026-12-09T13:52:19.474689+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -21138,16 +21138,16 @@
               "onAt": "12:06"
             },
             {
-              "playerId": "WAL_09",
-              "name": "Jack Pritchard",
-              "number": 23,
+              "playerId": "WAL_07",
+              "name": "Fred Newbold",
+              "number": 17,
               "position": null,
               "onAt": "48:43"
             },
             {
-              "playerId": "WAL_07",
-              "name": "Fred Newbold",
-              "number": 17,
+              "playerId": "WAL_09",
+              "name": "Jack Pritchard",
+              "number": 23,
               "position": null,
               "onAt": "09:53"
             },
