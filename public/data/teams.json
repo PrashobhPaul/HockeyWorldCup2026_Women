@@ -57,7 +57,7 @@
       "contender_tier": "contender",
       "win_prob": 14.7,
       "intro": "Los Leones changed the sport's power map when they took Olympic gold in 2016, and they have never gone back to being anyone's outsiders. Two world titles sit in the cabinet, the most recent in 2010. Argentina's game is built on speed of thought — quick restarts, aggressive pressing, drag-flick threat from distance — and Lucas Martín Rossi leads a group that has grown up together. Pool A pits them against the hosts immediately, which is exactly the kind of opening night they enjoy.",
-      "fih_points": 3512.35,
+      "fih_points": 3551.11,
       "form": {
         "played": 7,
         "wins": 4,
@@ -185,7 +185,7 @@
       "contender_tier": "challenger",
       "win_prob": 2.1,
       "intro": "Les Bleus are the story of the last decade in European hockey — from qualification afterthought to a side nobody wants in their pool. France build around Victor Charlet, whose corner routines can win a match on their own, and a counter-attack that punishes a single lost midfield duel. Drawn with Belgium and Germany in Pool B, they will need one upset; on their evidence of recent years, that is not a fanciful ask.",
-      "fih_points": 2803.1,
+      "fih_points": 2795.83,
       "form": {
         "played": 6,
         "wins": 2,
@@ -441,7 +441,7 @@
       "contender_tier": "favourite",
       "win_prob": 8.1,
       "intro": "England have never won a World Cup, a fact that sits alongside a consistent presence in the last eight and a domestic system that keeps producing forwards. Sam Ward's finishing and Will Calnan's captaincy give them a spine, and their pressing game is among the most organised in Europe. Pool D pairs them with India in what may be the tie of the first round, with Pakistan and Wales offering no free points.",
-      "fih_points": 3457.42,
+      "fih_points": 3434.67,
       "form": {
         "played": 6,
         "wins": 3,
@@ -505,7 +505,7 @@
       "contender_tier": "outsider",
       "win_prob": 0.9,
       "intro": "The Dragons arrive ranked sixteenth of sixteen, at their second World Cup, and with nothing to lose in the most literal sense. Wales defend deep, break through Rupert Shipperley, and treat every corner won as a genuine event. Drawn with India, England and Pakistan in Pool D, they will be underdogs in all three matches — which, as Wales have shown before, is the situation in which they are hardest to beat.",
-      "fih_points": 2306.2,
+      "fih_points": 2302.7,
       "form": {
         "played": 5,
         "wins": 0,
@@ -518,5 +518,5 @@
   ],
   "intros_note": "Team introductions written before the tournament (pre-push-back, 15 Aug 2026). Not updated with results.",
   "rankings_source": "https://www.fih.hockey/outdoor-hockey-rankings",
-  "rankings_updated_at": "2026-12-10T04:46:13.563262+00:00"
+  "rankings_updated_at": "2026-12-12T03:50:55.487675+00:00"
 }
