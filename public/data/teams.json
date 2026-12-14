@@ -57,7 +57,7 @@
       "contender_tier": "contender",
       "win_prob": 14.7,
       "intro": "Los Leones changed the sport's power map when they took Olympic gold in 2016, and they have never gone back to being anyone's outsiders. Two world titles sit in the cabinet, the most recent in 2010. Argentina's game is built on speed of thought — quick restarts, aggressive pressing, drag-flick threat from distance — and Lucas Martín Rossi leads a group that has grown up together. Pool A pits them against the hosts immediately, which is exactly the kind of opening night they enjoy.",
-      "fih_points": 3551.11,
+      "fih_points": 3561.68,
       "form": {
         "played": 7,
         "wins": 4,
@@ -185,7 +185,7 @@
       "contender_tier": "challenger",
       "win_prob": 2.1,
       "intro": "Les Bleus are the story of the last decade in European hockey — from qualification afterthought to a side nobody wants in their pool. France build around Victor Charlet, whose corner routines can win a match on their own, and a counter-attack that punishes a single lost midfield duel. Drawn with Belgium and Germany in Pool B, they will need one upset; on their evidence of recent years, that is not a fanciful ask.",
-      "fih_points": 2762.44,
+      "fih_points": 2751.87,
       "form": {
         "played": 6,
         "wins": 2,
@@ -518,5 +518,5 @@
   ],
   "intros_note": "Team introductions written before the tournament (pre-push-back, 15 Aug 2026). Not updated with results.",
   "rankings_source": "https://www.fih.hockey/outdoor-hockey-rankings",
-  "rankings_updated_at": "2026-12-13T08:17:14.383313+00:00"
+  "rankings_updated_at": "2026-12-14T15:00:04.554554+00:00"
 }

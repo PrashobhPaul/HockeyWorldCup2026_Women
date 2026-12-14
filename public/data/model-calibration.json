@@ -63,7 +63,7 @@
     {
       "id": "B4",
       "pick": "HOME",
-      "conf_pct": 55,
+      "conf_pct": 54,
       "correct": false
     },
     {
@@ -153,7 +153,7 @@
     {
       "id": "S2H1",
       "pick": "HOME",
-      "conf_pct": 73,
+      "conf_pct": 72,
       "correct": false
     },
     {
@@ -273,7 +273,7 @@
     {
       "id": "SF2",
       "pick": "HOME",
-      "conf_pct": 53,
+      "conf_pct": 52,
       "correct": true
     },
     {
@@ -289,5 +289,5 @@
       "correct": false
     }
   ],
-  "updated_at": "2026-12-13T08:17:34.278647+00:00"
+  "updated_at": "2026-12-14T15:00:23.616257+00:00"
 }
