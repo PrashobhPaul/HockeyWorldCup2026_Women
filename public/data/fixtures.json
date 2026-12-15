@@ -4,7 +4,7 @@
   "location": "Belgium & Netherlands",
   "start": "2026-08-15",
   "end": "2026-08-30",
-  "last_updated": "2026-12-14T15:00:23.170971+00:00",
+  "last_updated": "2026-12-15T11:52:35.094578+00:00",
   "source": "FIH TMS",
   "phases": [
     "Pool A",
@@ -1168,7 +1168,7 @@
       "enrichment": "official",
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-29T01:19:32.993542+00:00",
+        "generated_at": "2026-12-15T11:52:35.077471+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -1310,16 +1310,16 @@
               "onAt": "43:29"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "28:43"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "27:18"
             }
@@ -5121,7 +5121,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-29T01:19:32.996427+00:00",
+        "generated_at": "2026-12-15T11:52:35.080378+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -5421,16 +5421,16 @@
               "onAt": "29:50"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "43:46"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "21:28"
             }
@@ -9789,7 +9789,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-29T01:19:32.999629+00:00",
+        "generated_at": "2026-12-15T11:52:35.083493+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -10103,16 +10103,16 @@
               "onAt": "29:13"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "36:46"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "45:10"
             }
@@ -13845,7 +13845,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-29T01:19:33.002530+00:00",
+        "generated_at": "2026-12-15T11:52:35.086250+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -13987,16 +13987,16 @@
               "onAt": "33:46"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "09:13"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "11:24"
             }
@@ -17483,7 +17483,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-11-28T14:40:39.031123+00:00",
+        "generated_at": "2026-12-15T11:52:35.088691+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -17625,16 +17625,16 @@
               "onAt": "16:04"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "37:42"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "40:29"
             }
@@ -23707,7 +23707,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-29T01:19:33.009921+00:00",
+        "generated_at": "2026-12-15T11:52:35.093210+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -23849,16 +23849,16 @@
               "onAt": "24:47"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "37:37"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "51:51"
             }
@@ -24642,7 +24642,7 @@
       ],
       "lineups": {
         "source": "estimated",
-        "generated_at": "2026-08-29T01:19:33.010545+00:00",
+        "generated_at": "2026-12-15T11:52:35.093877+00:00",
         "home": {
           "formation": "4-3-3",
           "fromTeamList": true,
@@ -24956,16 +24956,16 @@
               "onAt": "51:24"
             },
             {
-              "playerId": "GER_16",
-              "name": "Antheus Barry",
-              "number": 38,
+              "playerId": "GER_12",
+              "name": "Erik Kleinlein",
+              "number": 24,
               "position": null,
               "onAt": "28:55"
             },
             {
-              "playerId": "GER_12",
-              "name": "Erik Kleinlein",
-              "number": 24,
+              "playerId": "GER_16",
+              "name": "Antheus Barry",
+              "number": 38,
               "position": null,
               "onAt": "48:15"
             }

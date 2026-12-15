@@ -8,7 +8,7 @@
       "name": "Netherlands",
       "flag": "🇳🇱",
       "pool": "A",
-      "fih_rank": 5,
+      "fih_rank": 7,
       "host": true,
       "nickname": "Oranje",
       "color": "#FF6400",
@@ -25,7 +25,7 @@
       "contender_tier": "favourite",
       "win_prob": 18.2,
       "intro": "Three-time world champions and the most decorated side never to stop rebuilding, the Netherlands arrive as hosts of half the tournament and as the team the draw was arranged around. Oranje's last world title came in 2004, an absence that sits uneasily with a nation that treats hockey as a birthright. Thierry Brinkman captains a squad built on relentless circle entries and a goalkeeper in Pirmin Blaak who has seen every kind of World Cup night. In Pool A they should have room to find rhythm early.",
-      "fih_points": 3481.3,
+      "fih_points": 3441.88,
       "form": {
         "played": 7,
         "wins": 5,
@@ -57,7 +57,7 @@
       "contender_tier": "contender",
       "win_prob": 14.7,
       "intro": "Los Leones changed the sport's power map when they took Olympic gold in 2016, and they have never gone back to being anyone's outsiders. Two world titles sit in the cabinet, the most recent in 2010. Argentina's game is built on speed of thought — quick restarts, aggressive pressing, drag-flick threat from distance — and Lucas Martín Rossi leads a group that has grown up together. Pool A pits them against the hosts immediately, which is exactly the kind of opening night they enjoy.",
-      "fih_points": 3561.68,
+      "fih_points": 3527.81,
       "form": {
         "played": 7,
         "wins": 4,
@@ -136,7 +136,7 @@
       "name": "Belgium",
       "flag": "🇧🇪",
       "pool": "B",
-      "fih_rank": 2,
+      "fih_rank": 1,
       "host": true,
       "nickname": "Red Lions",
       "color": "#EF3340",
@@ -153,7 +153,7 @@
       "contender_tier": "favourite",
       "win_prob": 16.9,
       "intro": "The Red Lions are the modern era's great overachievers: Olympic champions, world champions in 2018, and co-hosts here with a home crowd in Brussels for the knockout nights. Belgium have no World Cup title from before their golden generation and everything since. Alexander Hendrickx remains the most feared drag-flicker in the game, Vincent Vanasch one of its best goalkeepers, and Arthur de Sloover captains a side that treats structure as a weapon. Anything less than the medal rounds would count as failure.",
-      "fih_points": 3692.9,
+      "fih_points": 3732.32,
       "form": {
         "played": 5,
         "wins": 2,
@@ -200,7 +200,7 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "pool": "B",
-      "fih_rank": 1,
+      "fih_rank": 2,
       "host": false,
       "nickname": "Die Mannschaft",
       "color": "#FFCE00",
@@ -424,7 +424,7 @@
       "name": "England",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "pool": "D",
-      "fih_rank": 7,
+      "fih_rank": 5,
       "host": false,
       "nickname": "Three Lions",
       "color": "#CF142B",
@@ -441,7 +441,7 @@
       "contender_tier": "favourite",
       "win_prob": 8.1,
       "intro": "England have never won a World Cup, a fact that sits alongside a consistent presence in the last eight and a domestic system that keeps producing forwards. Sam Ward's finishing and Will Calnan's captaincy give them a spine, and their pressing game is among the most organised in Europe. Pool D pairs them with India in what may be the tie of the first round, with Pakistan and Wales offering no free points.",
-      "fih_points": 3458.79,
+      "fih_points": 3485.13,
       "form": {
         "played": 6,
         "wins": 3,
@@ -488,7 +488,7 @@
       "name": "Wales",
       "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
       "pool": "D",
-      "fih_rank": 18,
+      "fih_rank": 17,
       "host": false,
       "nickname": "Dragons",
       "color": "#C8102E",
@@ -505,7 +505,7 @@
       "contender_tier": "outsider",
       "win_prob": 0.9,
       "intro": "The Dragons arrive ranked sixteenth of sixteen, at their second World Cup, and with nothing to lose in the most literal sense. Wales defend deep, break through Rupert Shipperley, and treat every corner won as a genuine event. Drawn with India, England and Pakistan in Pool D, they will be underdogs in all three matches — which, as Wales have shown before, is the situation in which they are hardest to beat.",
-      "fih_points": 2308.26,
+      "fih_points": 2313.91,
       "form": {
         "played": 5,
         "wins": 0,
@@ -518,5 +518,5 @@
   ],
   "intros_note": "Team introductions written before the tournament (pre-push-back, 15 Aug 2026). Not updated with results.",
   "rankings_source": "https://www.fih.hockey/outdoor-hockey-rankings",
-  "rankings_updated_at": "2026-12-14T15:00:04.554554+00:00"
+  "rankings_updated_at": "2026-12-15T11:52:12.222428+00:00"
 }
