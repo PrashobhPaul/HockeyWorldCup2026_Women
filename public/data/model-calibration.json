@@ -1,9 +1,9 @@
 {
   "matches": 47,
-  "correct": 30,
-  "accuracy_pct": 64,
-  "brier": 0.4469,
-  "log_loss": 0.7645,
+  "correct": 33,
+  "accuracy_pct": 70,
+  "brier": 0.4461,
+  "log_loss": 0.7654,
   "method": "as-of-then replay: every completed match re-scored with only the form and rankings available before its own push-back",
   "replay": [
     {
@@ -15,7 +15,7 @@
     {
       "id": "B1",
       "pick": "HOME",
-      "conf_pct": 94,
+      "conf_pct": 95,
       "correct": true
     },
     {
@@ -74,9 +74,9 @@
     },
     {
       "id": "B3",
-      "pick": "DRAW",
-      "conf_pct": 39,
-      "correct": false
+      "pick": "AWAY",
+      "conf_pct": 43,
+      "correct": true
     },
     {
       "id": "A4",
@@ -87,7 +87,7 @@
     {
       "id": "C3",
       "pick": "HOME",
-      "conf_pct": 39,
+      "conf_pct": 43,
       "correct": true
     },
     {
@@ -117,7 +117,7 @@
     {
       "id": "B6",
       "pick": "AWAY",
-      "conf_pct": 94,
+      "conf_pct": 95,
       "correct": false
     },
     {
@@ -165,14 +165,14 @@
     {
       "id": "GOLD",
       "pick": "AWAY",
-      "conf_pct": 62,
+      "conf_pct": 75,
       "correct": false
     },
     {
       "id": "S2F1",
-      "pick": "AWAY",
-      "conf_pct": 40,
-      "correct": false
+      "pick": "DRAW",
+      "conf_pct": 38,
+      "correct": true
     },
     {
       "id": "S2G1",
@@ -212,14 +212,14 @@
     },
     {
       "id": "S2F3",
-      "pick": "DRAW",
-      "conf_pct": 38,
-      "correct": false
+      "pick": "HOME",
+      "conf_pct": 42,
+      "correct": true
     },
     {
       "id": "S2F4",
       "pick": "AWAY",
-      "conf_pct": 71,
+      "conf_pct": 69,
       "correct": false
     },
     {
@@ -267,13 +267,13 @@
     {
       "id": "SF1",
       "pick": "HOME",
-      "conf_pct": 54,
+      "conf_pct": 58,
       "correct": false
     },
     {
       "id": "SF2",
       "pick": "HOME",
-      "conf_pct": 56,
+      "conf_pct": 65,
       "correct": true
     },
     {
@@ -285,9 +285,9 @@
     {
       "id": "S2F2",
       "pick": "HOME",
-      "conf_pct": 58,
+      "conf_pct": 72,
       "correct": false
     }
   ],
-  "updated_at": "2026-12-15T11:52:35.493445+00:00"
+  "updated_at": "2026-12-17T03:45:03.097055+00:00"
 }
