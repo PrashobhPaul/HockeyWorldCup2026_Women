@@ -136,7 +136,7 @@
       "name": "Belgium",
       "flag": "🇧🇪",
       "pool": "B",
-      "fih_rank": 2,
+      "fih_rank": 1,
       "host": true,
       "nickname": "Red Lions",
       "color": "#EF3340",
@@ -153,7 +153,7 @@
       "contender_tier": "favourite",
       "win_prob": 16.9,
       "intro": "The Red Lions are the modern era's great overachievers: Olympic champions, world champions in 2018, and co-hosts here with a home crowd in Brussels for the knockout nights. Belgium have no World Cup title from before their golden generation and everything since. Alexander Hendrickx remains the most feared drag-flicker in the game, Vincent Vanasch one of its best goalkeepers, and Arthur de Sloover captains a side that treats structure as a weapon. Anything less than the medal rounds would count as failure.",
-      "fih_points": 3755.64,
+      "fih_points": 3806.19,
       "form": {
         "played": 5,
         "wins": 2,
@@ -200,7 +200,7 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "pool": "B",
-      "fih_rank": 1,
+      "fih_rank": 2,
       "host": false,
       "nickname": "Die Mannschaft",
       "color": "#FFCE00",
@@ -217,7 +217,7 @@
       "contender_tier": "contender",
       "win_prob": 9.3,
       "intro": "Four world titles, the most of any nation here, and a habit of arriving at tournaments in better shape than the rankings suggest. Germany's last World Cup came in 2006, but the intervening years have produced a stream of finals and a culture that reloads rather than rebuilds. Niklas Wellen and Christopher Rühr give them scoring from open play as well as set pieces. Pool B alongside Belgium is the toughest first-round draw in the tournament.",
-      "fih_points": 3766.48,
+      "fih_points": 3715.94,
       "form": {
         "played": 7,
         "wins": 4,
@@ -518,5 +518,5 @@
   ],
   "intros_note": "Team introductions written before the tournament (pre-push-back, 15 Aug 2026). Not updated with results.",
   "rankings_source": "https://www.fih.hockey/outdoor-hockey-rankings",
-  "rankings_updated_at": "2026-12-20T01:30:45.456617+00:00"
+  "rankings_updated_at": "2026-12-21T00:55:11.312260+00:00"
 }
