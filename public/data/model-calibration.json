@@ -2,8 +2,8 @@
   "matches": 47,
   "correct": 30,
   "accuracy_pct": 64,
-  "brier": 0.4539,
-  "log_loss": 0.7777,
+  "brier": 0.458,
+  "log_loss": 0.7836,
   "method": "as-of-then replay: every completed match re-scored with only the form and rankings available before its own push-back",
   "replay": [
     {
@@ -45,7 +45,7 @@
     {
       "id": "A2",
       "pick": "HOME",
-      "conf_pct": 70,
+      "conf_pct": 76,
       "correct": true
     },
     {
@@ -86,9 +86,9 @@
     },
     {
       "id": "C3",
-      "pick": "DRAW",
-      "conf_pct": 38,
-      "correct": false
+      "pick": "HOME",
+      "conf_pct": 41,
+      "correct": true
     },
     {
       "id": "C4",
@@ -99,7 +99,7 @@
     {
       "id": "BRZ",
       "pick": "DRAW",
-      "conf_pct": 38,
+      "conf_pct": 39,
       "correct": false
     },
     {
@@ -165,7 +165,7 @@
     {
       "id": "GOLD",
       "pick": "AWAY",
-      "conf_pct": 57,
+      "conf_pct": 63,
       "correct": false
     },
     {
@@ -189,7 +189,7 @@
     {
       "id": "S2E1",
       "pick": "HOME",
-      "conf_pct": 78,
+      "conf_pct": 83,
       "correct": true
     },
     {
@@ -219,7 +219,7 @@
     {
       "id": "S2F4",
       "pick": "AWAY",
-      "conf_pct": 74,
+      "conf_pct": 79,
       "correct": false
     },
     {
@@ -242,9 +242,9 @@
     },
     {
       "id": "S2E4",
-      "pick": "DRAW",
-      "conf_pct": 38,
-      "correct": true
+      "pick": "HOME",
+      "conf_pct": 41,
+      "correct": false
     },
     {
       "id": "POS13",
@@ -266,8 +266,8 @@
     },
     {
       "id": "SF1",
-      "pick": "DRAW",
-      "conf_pct": 38,
+      "pick": "HOME",
+      "conf_pct": 50,
       "correct": false
     },
     {
@@ -285,9 +285,9 @@
     {
       "id": "S2F2",
       "pick": "HOME",
-      "conf_pct": 54,
+      "conf_pct": 60,
       "correct": false
     }
   ],
-  "updated_at": "2026-12-21T00:55:44.681903+00:00"
+  "updated_at": "2026-12-22T04:40:36.796341+00:00"
 }
