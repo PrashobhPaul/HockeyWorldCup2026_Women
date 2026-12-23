@@ -1,9 +1,9 @@
 {
   "matches": 47,
-  "correct": 30,
-  "accuracy_pct": 64,
-  "brier": 0.458,
-  "log_loss": 0.7836,
+  "correct": 29,
+  "accuracy_pct": 62,
+  "brier": 0.443,
+  "log_loss": 0.7598,
   "method": "as-of-then replay: every completed match re-scored with only the form and rankings available before its own push-back",
   "replay": [
     {
@@ -45,7 +45,7 @@
     {
       "id": "A2",
       "pick": "HOME",
-      "conf_pct": 76,
+      "conf_pct": 79,
       "correct": true
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": "B3",
       "pick": "DRAW",
-      "conf_pct": 38,
+      "conf_pct": 39,
       "correct": false
     },
     {
@@ -86,9 +86,9 @@
     },
     {
       "id": "C3",
-      "pick": "HOME",
-      "conf_pct": 41,
-      "correct": true
+      "pick": "DRAW",
+      "conf_pct": 38,
+      "correct": false
     },
     {
       "id": "C4",
@@ -165,13 +165,13 @@
     {
       "id": "GOLD",
       "pick": "AWAY",
-      "conf_pct": 63,
+      "conf_pct": 52,
       "correct": false
     },
     {
       "id": "S2F1",
       "pick": "AWAY",
-      "conf_pct": 51,
+      "conf_pct": 40,
       "correct": false
     },
     {
@@ -189,7 +189,7 @@
     {
       "id": "S2E1",
       "pick": "HOME",
-      "conf_pct": 83,
+      "conf_pct": 85,
       "correct": true
     },
     {
@@ -219,7 +219,7 @@
     {
       "id": "S2F4",
       "pick": "AWAY",
-      "conf_pct": 79,
+      "conf_pct": 66,
       "correct": false
     },
     {
@@ -243,7 +243,7 @@
     {
       "id": "S2E4",
       "pick": "HOME",
-      "conf_pct": 41,
+      "conf_pct": 48,
       "correct": false
     },
     {
@@ -267,13 +267,13 @@
     {
       "id": "SF1",
       "pick": "HOME",
-      "conf_pct": 50,
+      "conf_pct": 42,
       "correct": false
     },
     {
       "id": "SF2",
       "pick": "HOME",
-      "conf_pct": 55,
+      "conf_pct": 52,
       "correct": true
     },
     {
@@ -285,9 +285,9 @@
     {
       "id": "S2F2",
       "pick": "HOME",
-      "conf_pct": 60,
+      "conf_pct": 49,
       "correct": false
     }
   ],
-  "updated_at": "2026-12-22T04:40:36.796341+00:00"
+  "updated_at": "2026-12-23T05:08:13.540029+00:00"
 }

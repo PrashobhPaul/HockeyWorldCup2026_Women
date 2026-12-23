@@ -25,7 +25,7 @@
       "contender_tier": "favourite",
       "win_prob": 18.2,
       "intro": "Three-time world champions and the most decorated side never to stop rebuilding, the Netherlands arrive as hosts of half the tournament and as the team the draw was arranged around. Oranje's last world title came in 2004, an absence that sits uneasily with a nation that treats hockey as a birthright. Thierry Brinkman captains a squad built on relentless circle entries and a goalkeeper in Pirmin Blaak who has seen every kind of World Cup night. In Pool A they should have room to find rhythm early.",
-      "fih_points": 3389.63,
+      "fih_points": 3422.79,
       "form": {
         "played": 7,
         "wins": 5,
@@ -153,7 +153,7 @@
       "contender_tier": "favourite",
       "win_prob": 16.9,
       "intro": "The Red Lions are the modern era's great overachievers: Olympic champions, world champions in 2018, and co-hosts here with a home crowd in Brussels for the knockout nights. Belgium have no World Cup title from before their golden generation and everything since. Alexander Hendrickx remains the most feared drag-flicker in the game, Vincent Vanasch one of its best goalkeepers, and Arthur de Sloover captains a side that treats structure as a weapon. Anything less than the medal rounds would count as failure.",
-      "fih_points": 3806.19,
+      "fih_points": 3738.67,
       "form": {
         "played": 5,
         "wins": 2,
@@ -217,7 +217,7 @@
       "contender_tier": "contender",
       "win_prob": 9.3,
       "intro": "Four world titles, the most of any nation here, and a habit of arriving at tournaments in better shape than the rankings suggest. Germany's last World Cup came in 2006, but the intervening years have produced a stream of finals and a culture that reloads rather than rebuilds. Niklas Wellen and Christopher Rühr give them scoring from open play as well as set pieces. Pool B alongside Belgium is the toughest first-round draw in the tournament.",
-      "fih_points": 3715.94,
+      "fih_points": 3682.78,
       "form": {
         "played": 7,
         "wins": 4,
@@ -296,7 +296,7 @@
       "name": "Spain",
       "flag": "🇪🇸",
       "pool": "C",
-      "fih_rank": 6,
+      "fih_rank": 5,
       "host": false,
       "nickname": "Los Redsticks",
       "color": "#AA151B",
@@ -313,7 +313,7 @@
       "contender_tier": "contender",
       "win_prob": 6.2,
       "intro": "World champions in 1998 and perennial spoilers ever since, Los Redsticks are the side that ends other nations' tournaments. Spain's strength is a settled defensive shape and a corner battery built around Marc Miralles and Pau Quemada. Drawn with Australia in Pool C, they will fancy second place and a Stage-2 draw where their patience and set-piece accuracy can outlast a more expansive opponent.",
-      "fih_points": 3455.92,
+      "fih_points": 3523.44,
       "form": {
         "played": 7,
         "wins": 5,
@@ -424,7 +424,7 @@
       "name": "England",
       "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "pool": "D",
-      "fih_rank": 5,
+      "fih_rank": 6,
       "host": false,
       "nickname": "Three Lions",
       "color": "#CF142B",
@@ -518,5 +518,5 @@
   ],
   "intros_note": "Team introductions written before the tournament (pre-push-back, 15 Aug 2026). Not updated with results.",
   "rankings_source": "https://www.fih.hockey/outdoor-hockey-rankings",
-  "rankings_updated_at": "2026-12-22T04:40:13.066239+00:00"
+  "rankings_updated_at": "2026-12-23T05:07:23.858380+00:00"
 }
